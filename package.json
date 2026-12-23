@@ -73,17 +73,17 @@
     "@babel/register": "^7.4.0",
     "babel-loader": "^8.0.5",
     "benchmark": "^2.1.4",
-    "eslint": "^5.15.3",
+    "eslint": "^10.17.0",
     "he": "^1.2.0",
     "http-server": "^0.11.1",
     "istanbul": "^0.4.5",
     "jasmine": "^3.3.1",
     "portfinder": "^1.0.20",
     "prettier": "^1.15.3",
-    "webpack": "^4.29.6",
-    "webpack-cli": "^3.3.0",
+    "webpack": "^5.114.2",
+    "webpack-cli": "^7.3.3",
     "xml2js": "^0.4.19",
-    "zombie": "^5.0.8"
+    "zombie": "^6.1.4"
   },
   "dependencies": {
     "configstore": "^4.0.0",
